@@ -1,0 +1,19 @@
+body {
+    background-color: black;
+    color: white;  
+}
+
+a {
+    color: rosybrown;
+}
+
+
+ul {
+    list-style: none;
+}
+
+
+li {
+    display: inline-block;
+    margin: 0 8px;
+}
